@@ -1,3 +1,6 @@
+# Cursor/IDE history (may contain secrets)
+.specstory/
+
 # Dependencies
 node_modules/
 
